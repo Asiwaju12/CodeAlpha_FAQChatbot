@@ -18,7 +18,7 @@
         "How can I pay?",
         "Is cash on delivery available?"
       ],
-      "answer": "We accept Visa, Mastercard, American Express, PayPal, Google Pay, Apple Pay and Cash on Delivery (COD) for orders under $200."
+      "answer": "We accept Visa and Mastercard debit cards, bank transfers and USSD payments. Cash on Delivery (COD) is available for eligible orders below ₦300,000."
     },
     {
       "question": "How long does shipping take?",
@@ -36,7 +36,7 @@
         "What are the delivery charges?",
         "Do you offer free delivery?"
       ],
-      "answer": "Shipping is free on all orders over $50. Below that, standard shipping costs $4.99 and express shipping costs $12.99."
+      "answer": "Shipping is free on all orders over ₦50,000. Below that, standard delivery costs ₦2,500 and express delivery costs ₦6,500."
     },
     {
       "question": "How can I track my order?",
@@ -170,7 +170,7 @@
         "Do you have a rewards program?",
         "Earn points"
       ],
-      "answer": "With ShopEasy Rewards you earn 1 point for every $1 spent. Every 100 points can be redeemed for $5 off a future order. Points are valid for 12 months."
+      "answer": "With ShopEasy Rewards you earn 1 point for every ₦1,000 spent. Every 100 points can be redeemed for ₦500 off a future order. Points are valid for 12 months."
     },
     {
       "question": "Do your products come with a warranty?",
@@ -209,7 +209,7 @@
         "Support email",
         "How do I reach you?"
       ],
-      "answer": "You can reach us 24/7 through live chat on our website, by email at support@shopeasy.example, or by phone at +1-800-555-0199 (Mon-Sat, 9 AM - 8 PM)."
+      "answer": "You can reach us 24/7 through live chat on our website, by email at support@shopeasy.example, or by phone at +234 800 000 0000 (Mon-Sat, 9 AM - 8 PM)."
     },
     {
       "question": "Do you offer gift cards?",
@@ -218,7 +218,7 @@
         "Gift card balance",
         "Buy a gift card for a friend"
       ],
-      "answer": "Yes! Digital gift cards are available from $10 to $500 and are delivered by email. They never expire and can be used on any product in the store."
+      "answer": "Yes! Digital gift cards are available from ₦10,000 to ₦500,000 and are delivered by email. They never expire and can be used on any product in the store."
     },
     {
       "question": "Can I add gift wrapping to my order?",
