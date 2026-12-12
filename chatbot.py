@@ -3,7 +3,6 @@
 
 import json
 import random
-import string
 from pathlib import Path
 
 import re
@@ -26,18 +25,6 @@ def preprocess(text):
 greetings = ["hi", "hello", "hey", "hii", "good morning", "good evening", "hello there"]
 thanks = ["thanks", "thank you", "thx", "thanks a lot", "ok thanks"]
 goodbyes = ["bye", "goodbye", "see you", "exit", "quit"]
-
-
-def preprocess(text):
-    tokens = nltk.word_tokenize(text.lower())
-    words = []
-    for t in tokens:
-        t = t.strip(string.punctuation)
-        if t and t not in stop_words:
-            # lemmatize as verb then noun, e.g. "returning" -> "return"
-            t = lemmatizer.lemmatize(lemmatizer.lemmatize(t, pos="v"))
-            words.append(t)
-    return " ".join(words)
 
 
 class FAQBot:
