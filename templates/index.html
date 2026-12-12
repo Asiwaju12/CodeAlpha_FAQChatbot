@@ -1,119 +1,81 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ Chatbot</title>
+  <title>{{ topic }} | Help Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #eef1f5;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
-    .chat-box {
-      width: 500px;
-      height: 85vh;
-      background: white;
-      border-radius: 10px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-      display: flex;
-      flex-direction: column;
-    }
-    .header {
-      background: #3b5bdb;
-      color: white;
-      padding: 15px;
-      border-radius: 10px 10px 0 0;
-    }
-    .header h2 { margin: 0; font-size: 18px; }
-    .header p { margin: 4px 0 0; font-size: 13px; }
-    #messages {
-      flex: 1;
-      overflow-y: auto;
-      padding: 15px;
-    }
-    .msg {
-      max-width: 80%;
-      padding: 9px 12px;
-      margin-bottom: 10px;
-      border-radius: 8px;
-      font-size: 14px;
-      line-height: 1.4;
-    }
-    .bot { background: #f1f3f5; }
-    .user { background: #3b5bdb; color: white; margin-left: auto; }
-    .info { font-size: 11px; color: gray; margin-top: 5px; }
-    .suggestion {
-      display: inline-block;
-      margin: 6px 5px 0 0;
-      padding: 4px 9px;
-      font-size: 12px;
-      border: 1px solid #3b5bdb;
-      border-radius: 12px;
-      background: white;
-      color: #3b5bdb;
-      cursor: pointer;
-    }
-    .suggestion:hover { background: #edf2ff; }
-    form {
-      display: flex;
-      padding: 10px;
-      border-top: 1px solid #ddd;
-    }
-    #input {
-      flex: 1;
-      padding: 10px;
-      font-size: 14px;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-    }
-    form button {
-      margin-left: 8px;
-      padding: 0 18px;
-      background: #3b5bdb;
-      color: white;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-    }
+    :root { --ink:#183b32; --green:#285c4b; --mint:#e6eee8; --paper:#f7f5ef; --line:#e5e3da; --muted:#78837c; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; padding:34px 18px; background:var(--paper); color:var(--ink); font-family:'DM Sans',sans-serif; display:flex; align-items:center; justify-content:center; }
+    .shell { width:min(100%,780px); }
+    .topline { display:flex; justify-content:space-between; align-items:center; margin:0 4px 16px; color:var(--green); font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; }
+    .topline span:last-child { color:var(--muted); font-weight:500; letter-spacing:.5px; text-transform:none; }
+    .chat-box { height:min(760px,86vh); min-height:560px; background:#fffefa; border:1px solid var(--line); border-radius:18px; box-shadow:0 18px 50px rgba(30,59,48,.08); display:flex; flex-direction:column; overflow:hidden; }
+    .header { padding:27px 30px 24px; background:var(--mint); border-bottom:1px solid #dce6dd; }
+    .eyebrow { margin:0 0 8px; color:var(--green); font-size:11px; font-weight:700; letter-spacing:1.7px; text-transform:uppercase; }
+    .header h1 { margin:0; font-family:'Playfair Display',serif; font-size:clamp(25px,4vw,34px); font-weight:600; letter-spacing:-.5px; }
+    .header p { margin:8px 0 0; color:#617168; font-size:13px; line-height:1.6; }
+    .chat-area { flex:1; min-height:0; display:flex; flex-direction:column; }
+    #messages { flex:1; overflow-y:auto; padding:25px 26px 12px; }
+    .msg { width:fit-content; max-width:min(82%,560px); padding:12px 15px; margin:0 0 13px; border-radius:13px; font-size:14px; line-height:1.6; overflow-wrap:anywhere; white-space:pre-wrap; }
+    .bot { background:#f0f2ed; color:#263e34; border-bottom-left-radius:4px; }
+    .user { margin-left:auto; background:var(--green); color:white; border-bottom-right-radius:4px; }
+    .info { margin-top:7px; color:#78837c; font-size:11px; }
+    .suggestion { display:inline-block; margin:9px 6px 0 0; padding:7px 11px; border:1px solid #b8cbbd; border-radius:20px; background:#fffefa; color:var(--green); font:500 12px 'DM Sans',sans-serif; cursor:pointer; text-align:left; }
+    .suggestion:hover { background:var(--mint); }
+    .composer { display:flex; gap:10px; padding:17px 20px; border-top:1px solid var(--line); background:#fffefa; }
+    #input { flex:1; min-width:0; padding:13px 15px; border:1px solid #d8ddd6; border-radius:9px; outline:none; background:white; color:var(--ink); font:14px 'DM Sans',sans-serif; }
+    #input:focus { border-color:var(--green); box-shadow:0 0 0 3px rgba(40,92,75,.09); }
+    .send { padding:0 22px; border:0; border-radius:9px; background:var(--green); color:white; font:600 13px 'DM Sans',sans-serif; cursor:pointer; }
+    .send:hover { background:#1e493b; }
+    .footnote { padding:0 22px 15px; color:#8a938c; font-size:11px; text-align:center; }
+    @media(max-width:560px) { body{padding:14px 10px;} .chat-box{height:calc(100vh - 58px);min-height:500px;border-radius:13px;} .header{padding:22px 20px;} #messages{padding:20px 15px 10px;} .composer{padding:13px 12px;} .send{padding:0 16px;} .topline{font-size:10px;} }
   </style>
 </head>
 <body>
-  <div class="chat-box">
-    <div class="header">
-      <h2>{{ topic }} - Help Bot</h2>
-      <p>Ask about orders, shipping, returns, payments...</p>
-    </div>
-    <div id="messages"></div>
-    <form id="form">
-      <input id="input" placeholder="Type your question" autocomplete="off">
-      <button type="submit">Send</button>
-    </form>
-  </div>
-
+  <main class="shell">
+    <div class="topline"><span>ShopEasy · Customer care</span><span>We're here to help</span></div>
+    <section class="chat-box">
+      <header class="header">
+        <p class="eyebrow">Help centre</p>
+        <h1>{{ topic }}</h1>
+        <p>Have a question about an order, delivery, returns or payment? Send it here and I'll help you find an answer.</p>
+      </header>
+      <div class="chat-area">
+        <div id="messages" aria-live="polite"></div>
+        <form class="composer" id="form">
+          <input id="input" placeholder="Write your question..." autocomplete="off" aria-label="Your question">
+          <button class="send" type="submit">Send</button>
+        </form>
+        <div class="footnote">Quick answers to common store questions</div>
+      </div>
+    </section>
+  </main>
   <script>
     var messages = document.getElementById("messages");
     var input = document.getElementById("input");
-
     function addMessage(text, sender, data) {
       var div = document.createElement("div");
       div.className = "msg " + sender;
       div.innerText = text;
-
       if (data && data.matched) {
         var info = document.createElement("div");
         info.className = "info";
-        info.innerText = "Matched: " + data.matched + " (score " + data.score + ")";
+        info.innerText = "Matched question: " + data.matched;
         div.appendChild(info);
       }
-      if (data && data.suggestions) {
-        div.appendChild(document.createElement("br"));
+      if (data && data.suggestions && data.suggestions.length) {
+        var label = document.createElement("div");
+        label.className = "info";
+        label.innerText = "You could also ask:";
+        div.appendChild(label);
         data.suggestions.forEach(function (q) {
           var btn = document.createElement("button");
+          btn.type = "button";
           btn.className = "suggestion";
           btn.innerText = q;
           btn.onclick = function () { sendMessage(q); };
@@ -123,29 +85,17 @@
       messages.appendChild(div);
       messages.scrollTop = messages.scrollHeight;
     }
-
     function sendMessage(text) {
-      if (text.trim() == "") return;
-      addMessage(text, "user");
+      if (!text || !text.trim()) return;
+      addMessage(text.trim(), "user");
       input.value = "";
-
-      fetch("/chat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: text })
-      })
-        .then(function (res) { return res.json(); })
-        .then(function (data) { addMessage(data.answer, "bot", data); })
-        .catch(function () { addMessage("Error: could not connect to the server.", "bot"); });
+      fetch("/chat", { method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({message:text.trim()}) })
+        .then(function (res) { if (!res.ok) throw new Error("Request failed"); return res.json(); })
+        .then(function (data) { addMessage(data.answer || "Sorry, I couldn't find an answer just now.", "bot", data); })
+        .catch(function () { addMessage("I couldn't connect just now. Please try again in a moment.", "bot"); });
     }
-
-    document.getElementById("form").onsubmit = function (e) {
-      e.preventDefault();
-      sendMessage(input.value);
-    };
-
-    addMessage("Hi! I can answer questions about our store. You can type a question or click one below:",
-               "bot", { suggestions: {{ examples | tojson }} });
+    document.getElementById("form").onsubmit = function (e) { e.preventDefault(); sendMessage(input.value); };
+    addMessage("Hello! Welcome to ShopEasy. What can I help you with today?", "bot", { suggestions: {{ examples | tojson }} });
   </script>
 </body>
 </html>
