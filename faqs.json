@@ -1,0 +1,251 @@
+{
+  "topic": "ShopEasy Online Store",
+  "faqs": [
+    {
+      "question": "How do I place an order?",
+      "alternatives": [
+        "How can I buy something?",
+        "How to purchase a product",
+        "What are the steps to order?"
+      ],
+      "answer": "Browse the store, click \"Add to Cart\" on the items you want, then open your cart and click \"Checkout\". Enter your shipping address and payment details, review the order and click \"Place Order\". You'll get a confirmation email right away."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "alternatives": [
+        "Can I pay with a credit card?",
+        "Do you accept PayPal?",
+        "How can I pay?",
+        "Is cash on delivery available?"
+      ],
+      "answer": "We accept Visa, Mastercard, American Express, PayPal, Google Pay, Apple Pay and Cash on Delivery (COD) for orders under $200."
+    },
+    {
+      "question": "How long does shipping take?",
+      "alternatives": [
+        "When will my order arrive?",
+        "What is the delivery time?",
+        "How many days for delivery?"
+      ],
+      "answer": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days. International orders usually arrive within 7-14 business days."
+    },
+    {
+      "question": "How much does shipping cost?",
+      "alternatives": [
+        "Is shipping free?",
+        "What are the delivery charges?",
+        "Do you offer free delivery?"
+      ],
+      "answer": "Shipping is free on all orders over $50. Below that, standard shipping costs $4.99 and express shipping costs $12.99."
+    },
+    {
+      "question": "How can I track my order?",
+      "alternatives": [
+        "Where is my package?",
+        "Track my shipment",
+        "Order status",
+        "Where is my order?",
+        "Where is my parcel?",
+        "My delivery hasn't arrived yet"
+      ],
+      "answer": "Go to \"My Account\" > \"Orders\" and click \"Track\" next to your order. You'll also find the tracking number and a tracking link in your shipping confirmation email."
+    },
+    {
+      "question": "Do you ship internationally?",
+      "alternatives": [
+        "Can you deliver outside the country?",
+        "Which countries do you ship to?",
+        "Overseas delivery",
+        "Do you deliver to other countries?",
+        "Can I order from abroad?"
+      ],
+      "answer": "Yes! We ship to more than 60 countries. Shipping costs and delivery times are calculated at checkout based on your address. Customs duties, if any, are paid by the customer."
+    },
+    {
+      "question": "What is your return policy?",
+      "alternatives": [
+        "Can I return an item?",
+        "How many days do I have to return?",
+        "Return rules"
+      ],
+      "answer": "You can return most items within 30 days of delivery, as long as they are unused and in their original packaging. Electronics must be returned within 15 days. Personalized items cannot be returned."
+    },
+    {
+      "question": "How do I return a product?",
+      "alternatives": [
+        "How to send an item back",
+        "Start a return",
+        "Return process steps",
+        "Send back an item I bought",
+        "How do I send a product back?"
+      ],
+      "answer": "Go to \"My Account\" > \"Orders\", select the item and click \"Return Item\". Choose a reason, print the free return label and drop the package at any partner courier location."
+    },
+    {
+      "question": "When will I get my refund?",
+      "alternatives": [
+        "How long does a refund take?",
+        "Refund status",
+        "I have not received my money back"
+      ],
+      "answer": "Refunds are processed within 2 business days after we receive your return. It can then take 5-7 business days for the money to appear on your card or PayPal account."
+    },
+    {
+      "question": "Can I exchange an item for a different size or color?",
+      "alternatives": [
+        "Exchange product",
+        "Wrong size, can I swap it?",
+        "Replace item with another color"
+      ],
+      "answer": "Yes. Start a return from \"My Account\" > \"Orders\" and choose \"Exchange\" as the reason. Pick the new size or color and we'll ship it as soon as the original item is scanned by the courier."
+    },
+    {
+      "question": "Can I cancel my order?",
+      "alternatives": [
+        "How to cancel an order",
+        "I want to cancel my purchase",
+        "Stop my order"
+      ],
+      "answer": "You can cancel an order free of charge until it has been shipped. Go to \"My Account\" > \"Orders\" and click \"Cancel Order\". If it has already shipped, you can return it once it arrives."
+    },
+    {
+      "question": "Can I change my shipping address after placing an order?",
+      "alternatives": [
+        "Update delivery address",
+        "Wrong address on my order",
+        "Change address of order"
+      ],
+      "answer": "If the order hasn't shipped yet, open it in \"My Account\" > \"Orders\" and click \"Edit Address\". If it has already shipped, please contact our support team and we'll try to redirect it with the courier."
+    },
+    {
+      "question": "How do I create an account?",
+      "alternatives": [
+        "Sign up",
+        "Register a new account",
+        "How to make an account"
+      ],
+      "answer": "Click \"Sign Up\" at the top-right of any page and enter your name, email and a password, or sign up with your Google account. You'll receive a verification email to activate it."
+    },
+    {
+      "question": "I forgot my password. How do I reset it?",
+      "alternatives": [
+        "Reset password",
+        "Can't log in to my account",
+        "Change my password",
+        "Forgot login details"
+      ],
+      "answer": "Click \"Login\" and then \"Forgot Password?\". Enter your email address and we'll send you a link to set a new password. The link is valid for 1 hour."
+    },
+    {
+      "question": "Do I need an account to place an order?",
+      "alternatives": [
+        "Can I checkout as a guest?",
+        "Guest checkout",
+        "Buy without registering"
+      ],
+      "answer": "No, you can check out as a guest. Creating an account, however, lets you track orders, save addresses and earn loyalty points."
+    },
+    {
+      "question": "Do you offer discounts or promo codes?",
+      "alternatives": [
+        "Any coupons available?",
+        "Discount code",
+        "Are there any sales or offers?"
+      ],
+      "answer": "Yes! Subscribe to our newsletter to get 10% off your first order. We also run seasonal sales and share exclusive promo codes with newsletter subscribers."
+    },
+    {
+      "question": "How do I use a promo code?",
+      "alternatives": [
+        "Where do I enter a coupon?",
+        "Apply discount code",
+        "My coupon is not working"
+      ],
+      "answer": "Enter your code in the \"Promo Code\" box on the checkout page and click \"Apply\". Only one promo code can be used per order, and some codes have a minimum order value or an expiry date."
+    },
+    {
+      "question": "What is the loyalty program?",
+      "alternatives": [
+        "How do reward points work?",
+        "Do you have a rewards program?",
+        "Earn points"
+      ],
+      "answer": "With ShopEasy Rewards you earn 1 point for every $1 spent. Every 100 points can be redeemed for $5 off a future order. Points are valid for 12 months."
+    },
+    {
+      "question": "Do your products come with a warranty?",
+      "alternatives": [
+        "Is there a guarantee?",
+        "Product warranty period",
+        "My product stopped working"
+      ],
+      "answer": "All electronics come with a 1-year manufacturer warranty. If a product is faulty, contact support with your order number and a photo or video of the issue, and we'll arrange a repair or replacement."
+    },
+    {
+      "question": "I received a damaged or wrong item. What should I do?",
+      "alternatives": [
+        "My product arrived broken",
+        "Wrong item delivered",
+        "Item is defective",
+        "My order came broken",
+        "The product I received is damaged"
+      ],
+      "answer": "We're sorry about that! Please contact us within 48 hours of delivery with your order number and photos of the item. We'll send a replacement or a full refund at no extra cost."
+    },
+    {
+      "question": "Is my payment information secure?",
+      "alternatives": [
+        "Is it safe to pay on your website?",
+        "Do you store my card details?",
+        "Payment security"
+      ],
+      "answer": "Yes. All payments are encrypted with SSL and processed by PCI-DSS compliant payment providers. We never store your full card number on our servers."
+    },
+    {
+      "question": "How can I contact customer support?",
+      "alternatives": [
+        "Customer service phone number",
+        "Talk to a human",
+        "Support email",
+        "How do I reach you?"
+      ],
+      "answer": "You can reach us 24/7 through live chat on our website, by email at support@shopeasy.example, or by phone at +1-800-555-0199 (Mon-Sat, 9 AM - 8 PM)."
+    },
+    {
+      "question": "Do you offer gift cards?",
+      "alternatives": [
+        "Buy a gift voucher",
+        "Gift card balance",
+        "Buy a gift card for a friend"
+      ],
+      "answer": "Yes! Digital gift cards are available from $10 to $500 and are delivered by email. They never expire and can be used on any product in the store."
+    },
+    {
+      "question": "Can I add gift wrapping to my order?",
+      "alternatives": [
+        "Gift wrap option",
+        "Add a gift message",
+        "Wrap my order as a present"
+      ],
+      "answer": "Yes, select \"Add gift wrapping\" at checkout for $2.99 per item. You can also add a free personalized gift message."
+    },
+    {
+      "question": "An item is out of stock. When will it be available again?",
+      "alternatives": [
+        "Restock date",
+        "Product unavailable",
+        "Notify me when back in stock"
+      ],
+      "answer": "Click \"Notify Me\" on the product page and we'll email you as soon as it's back in stock. Most items are restocked within 2-3 weeks."
+    },
+    {
+      "question": "How do I unsubscribe from your newsletter?",
+      "alternatives": [
+        "Stop marketing emails",
+        "Unsubscribe emails",
+        "Too many emails"
+      ],
+      "answer": "Click the \"Unsubscribe\" link at the bottom of any of our emails, or turn off newsletters in \"My Account\" > \"Settings\" > \"Notifications\"."
+    }
+  ]
+}
