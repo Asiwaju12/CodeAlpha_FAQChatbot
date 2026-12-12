@@ -6,23 +6,22 @@ import random
 import string
 from pathlib import Path
 
-import nltk
-from nltk.corpus import stopwords
-from nltk.stem import WordNetLemmatizer
-from sklearn.feature_extraction.text import TfidfVectorizer
+import re
+from nltk.stem import PorterStemmer
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-# download nltk data if it's not there yet
-for path, pkg in [("tokenizers/punkt", "punkt"), ("tokenizers/punkt_tab", "punkt_tab"),
-                  ("corpora/stopwords", "stopwords"), ("corpora/wordnet", "wordnet")]:
-    try:
-        nltk.data.find(path)
-    except LookupError:
-        nltk.download(pkg, quiet=True)
+# Lightweight NLP preprocessing: tokenization, stop-word removal and stemming.
+# PorterStemmer does not require downloading NLTK corpora at runtime.
+stop_words = set(ENGLISH_STOP_WORDS) - {"not", "no"}
+stemmer = PorterStemmer()
 
-# keep "not"/"no" because they change the meaning
-stop_words = set(stopwords.words("english")) - {"not", "no"}
-lemmatizer = WordNetLemmatizer()
+
+def preprocess(text):
+    tokens = re.findall(r"[a-z0-9]+", text.lower())
+    words = [stemmer.stem(token) for token in tokens
+             if token not in stop_words and len(token) > 1]
+    return " ".join(words)
 
 greetings = ["hi", "hello", "hey", "hii", "good morning", "good evening", "hello there"]
 thanks = ["thanks", "thank you", "thx", "thanks a lot", "ok thanks"]
